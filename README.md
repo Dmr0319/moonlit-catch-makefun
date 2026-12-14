@@ -1,5 +1,11 @@
 # Moonlit Catch
 
+[![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Dmr0319/moonlit-catch-makefun/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Dmr0319/moonlit-catch-makefun/reward.svg)
+
+Entry for [Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200) on make.fun.
+
 Two minutes on a moonlit pier — cast, hook, and reel in the Golden Koi.
 
 A tiny, polished fishing game in a single HTML file (`game/index.html`, zero
